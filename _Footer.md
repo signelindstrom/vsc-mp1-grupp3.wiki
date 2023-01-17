@@ -1,1 +1,1 @@
-© 2023 grupp 3 (FE22, Grit Academy)
+© 2023 grupp 3 (Versionshantering, FE22 Grit Academy)
