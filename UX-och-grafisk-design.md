@@ -2,7 +2,7 @@
 
 ## Wireframes
 
-Inför arbetet med wireframes hade vi något av en brain storming session där alla kom med idéer och inputs. Vi utgick från "mentala modeller", dvs att folk redan har en idé om hur en vädersida ser ut och fungerar. De flesta väderappar är lika varandra. Därför 
+Inför arbetet med wireframes hade vi något av en brain storming session där alla kom med idéer och inputs. Vi utgick från "mentala modeller", dvs att folk redan har en idé om hur en vädersida ser ut och fungerar från tidigare interaktioner med liknande sidor, som alla ser ungefär likadana ut. 
 
 # Grafisk design
 
