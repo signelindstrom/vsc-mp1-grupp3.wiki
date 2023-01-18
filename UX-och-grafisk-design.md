@@ -4,6 +4,9 @@
 
 Inför arbetet med wireframes hade vi något av en brain storming session där alla kom med idéer och inputs. Vi utgick från "mentala modeller", dvs att folk redan har en idé om hur en vädersida ser ut och fungerar från tidigare interaktioner med liknande sidor, som alla ser ungefär likadana ut. 
 
+![wireframes 1](https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/wireframesnr1.jpeg)
+![wireframes 2](https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/wireframesnr2.JPG)
+
 # Grafisk design
 
 ## Färgpalett 
