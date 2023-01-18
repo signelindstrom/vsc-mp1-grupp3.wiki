@@ -42,3 +42,9 @@ Vi har tänkt på ett liknande sätt i vår dark mode-design, men vice versa. Fo
 ## Fonter 
 
 Till vår logga och vårt namn har vi valt fonten Sacramento, en font som liknar något man skulle kunna skrivit för hand. Det ger ett mindre strikt intryck och mjukar upp vår sida, eftersom vi vill framstå som avslappnade och familjära. Till resten av texten har vi valt sans-serif-fonten Quicksand, därför att den är tydlig och läsbar och passar bra till såväl enstaka siffror som längre text. Samtidigt är den mjuk eftersom att den har rundade hörn, och det bidrar också till vår önskade framtoning. 
+
+## Logga
+
+<img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/logo1.png" width="100">
+<img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/logo2.png" width="100">
+<img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/logo3.png" width="100">
