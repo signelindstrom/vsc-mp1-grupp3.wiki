@@ -7,6 +7,23 @@ Inför arbetet med wireframes hade vi något av en brain storming session där a
 ![wireframes 1](https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/wireframesnr1.jpeg)
 ![wireframes 2](https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/wireframesnr2.JPG)
 
+## Mockups
+
+### Mobil
+<img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/mobil-home.jpeg" width="200">
+<img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/mobil-dark.jpeg" width="200">
+<img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/mobil-search.jpeg" width="200">
+<img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/mobil-about.jpeg" width="200">
+<img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/mobil-contact.jpeg" width="200">
+
+### Desktop
+<img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/desktop-home.jpeg" width="400">
+<img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/desktop-dark.jpeg" width="400">
+<img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/desktop-search.jpeg" width="400">
+<img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/desktop-about.jpeg" width="400">
+<img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/desktop-contact.jpeg" width="400">
+
+
 # Grafisk design
 
 ## Färgpalett 
@@ -22,6 +39,6 @@ Textfärgen är en mycket mycket mörkt blå färg som nästan går mot svart. D
 
 Vi har tänkt på ett liknande sätt i vår dark mode-design, men vice versa. Fokus har varit på att det ska vara snällt för ögonen samtidigt som det är tydligt och vi behåller läsbarheten. Vi har inte utökat färgpaletten med t.ex. starkare accentfärger eftersom bilderna på vädret ibland är färgglada (t.ex. solen). Det ger tillräckligt mycket liv och kontrast på sidan. 
 
-# Fonter 
+## Fonter 
 
 Till vår logga och vårt namn har vi valt fonten Sacramento, en font som liknar något man skulle kunna skrivit för hand. Det ger ett mindre strikt intryck och mjukar upp vår sida, eftersom vi vill framstå som avslappnade och familjära. Till resten av texten har vi valt sans-serif-fonten Quicksand, därför att den är tydlig och läsbar och passar bra till såväl enstaka siffror som längre text. Samtidigt är den mjuk eftersom att den har rundade hörn, och det bidrar också till vår önskade framtoning. 
