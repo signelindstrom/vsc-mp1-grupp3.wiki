@@ -10,4 +10,4 @@ I denna funktion fetch:ar vi på API:ets "Geocoder", och använder oss av "Rever
 Återigen så fetch:ar vi, men den här gången från "Current Weather Data". I den url använder man sig också av long- och latitud koordinaterna. Den data vi får använder vi oss av för att få ut temperaturen just nu, luftfuktighet, soluppgång/solnedgång, vindhastighet och vad temperaturen känns som för användarens plats. Temperaturen får man ut i enheten Kelvin och för det har vi en separat funktion som gör en omvandling från Kelvin till Celsius, **kelvinToCelsius**, som återanvänds många gånger i koden. När vi fått informationen skriver vi ut den genom att använda _"querySelector"_ och hämta HTML-element med hjälp av deras _"Id"_.
 
 ### getDailyForecast
-Till sist så skickar vi long- och latitud koordinaterna till en funktion där vi får en kommande väderprognos. 
+Till sist så skickar vi long- och latitud koordinaterna till en funktion där vi får en kommande väderprognos. jag ska fortsätta skriva :))))
