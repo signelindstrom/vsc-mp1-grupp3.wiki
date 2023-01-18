@@ -34,12 +34,16 @@ En ändring vi gjorde i stadiet mellan wireframes och mockups var att vi tog bor
 * **Light mode textfärg: #16191a**
 * **Dark mode bakgrundsfärg: #1e1e1e**
 * **Dark mode textfärg: #e5edf0**
+* **Ljusare bakgrund för text/info-rutorna: #ffffff med 50% opacity**
+* **Dark mode bakgrund för text/info-rutorna: #000000 med 50% opacity**
 
 Vi har valt blå bakgrundsfärg till vår sida (light mode) eftersom vi vill att tankarna ska gå till en klar himmel. Samtidigt ville vi inte ha den för blå eller för saturerad, därför att vi ville ge ett lugnare intryck och inte göra vår sida alltför lik andra vädersidor. 
 
 Textfärgen är en mycket mycket mörkt blå färg som nästan går mot svart. Då blir det läsligt mot den ljusa bakgrunden samtidigt som vi undviker alltför mycket kontrast som kan uppstå om man använder helt svart eller vitt. 
 
-Vi har tänkt på ett liknande sätt i vår dark mode-design, men vice versa. Fokus har varit på att det ska vara snällt för ögonen samtidigt som det är tydligt och vi behåller läsbarheten. Vi har inte utökat färgpaletten med t.ex. starkare accentfärger eftersom bilderna på vädret ibland är färgglada (t.ex. solen). Det ger tillräckligt mycket liv och kontrast på sidan. 
+Vi har tänkt på ett liknande sätt i vår dark mode-design, men vice versa. Fokus har varit på att det ska vara snällt för ögonen samtidigt som det är tydligt och vi behåller läsbarheten. Vi har inte utökat färgpaletten med t.ex. starkare accentfärger eftersom bilderna på vädret ibland är färgglada (t.ex. solen). Det ger tillräckligt mycket liv och kontrast på sidan. Istället varieras färgerna genom att vit färg läggs på 50% opacity på de olika info-sektionerna (svart färg i dark mode). 
+
+
 
 ## Fonter 
 
