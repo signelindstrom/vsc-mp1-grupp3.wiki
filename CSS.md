@@ -1,5 +1,4 @@
 # Färgvariabler
-
 **--hoverGrey: hsl(230, 20%, 70%);**
 
 **--bgColorLightMode: hsl(186, 67%, 91%);**
@@ -18,5 +17,21 @@
 
 **--bgColorSideNavDarkMode: hsl(217, 33%, 8%, 0.8);**
 
-# Display
-Vi har endast använt flex på de containers som har innehåll i sig.
+# CSS-struktur
+**Style.css används på samtliga html-filer**
+##Display
+Vi har endast använt flex istället för grid-layouts. Detta gör att sidan får ett bättre flow. 
+
+# Media queries
+**Hemsidan är designad och kodad efter mobile-first principen.**
+Allt innehåll lägger sig i kolumner som defualt.
+
+## Breakpoints
+Vi har ett breakpoint på min-width: 600px.
+Innehållet ändras och tar upp två kolumner.
+
+## Dark-mode
+Vi har använt oss av @media (prefers-color-scheme: dark) för att byta ut färgerna på utvalda element.
+
+
+
