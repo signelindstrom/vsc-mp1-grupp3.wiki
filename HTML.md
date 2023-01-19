@@ -1,4 +1,4 @@
-Samtliga HTML-filers body består i första led/förgreningspunkt av tre sibling elements: header, main, footer.
+Samtliga HTML-filers body består i första led/förgreningspunkt av tre sibling elements: header, main, footer. I headern visas information om vad vår sida är och även navigation. I main finns allt huvudinnehåll på sidan. I footern finns copyrightinformation och sociala medier-länkar.
 
 Innehållet i header och footer är likadant genom samtliga HTML-filer.
 
