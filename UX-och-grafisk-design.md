@@ -32,7 +32,7 @@ En ändring vi gjorde i stadiet mellan wireframes och mockups var att vi tog bor
 
 * **Light mode bakgrundsfärg: #d7f4f7**
 * **Light mode textfärg: #16191a**
-* **Dark mode bakgrundsfärg: #1e1e1e**
+* **Dark mode bakgrundsfärg: #1b2535**
 * **Dark mode textfärg: #e5edf0**
 * **Ljusare bakgrund för text/info-rutorna: #ffffff med 50% opacity**
 * **Dark mode bakgrund för text/info-rutorna: #000000 med 50% opacity**
