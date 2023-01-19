@@ -53,6 +53,10 @@ Till vår logga och vårt namn har vi valt fonten Sacramento, en font som liknar
 
 ## Logga
 
+Det här var förslagen till loggor under mockup-fasen: 
+
 <img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/logo1.png" width="100">
 <img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/logo2.png" width="100">
 <img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/logo3.png" width="100">
+
+
