@@ -1,8 +1,8 @@
 # Färgvariabler
 
- **--hoverGrey: hsl(230, 20%, 70%);**
+**--hoverGrey: hsl(230, 20%, 70%);**
 
-** --locationIcon: hsl(240, 87%, 65%);**
+**--locationIcon: hsl(240, 87%, 65%);**
 
 **--bgColorLightMode: hsl(186, 67%, 91%);**
 
