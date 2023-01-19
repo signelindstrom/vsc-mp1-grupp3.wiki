@@ -13,6 +13,8 @@ Fokus har legat på att presentera relevant information så tydligt som möjligt
 
 En ändring vi gjorde i stadiet mellan wireframes och mockups var att vi tog bort idén om att ha "mer info" (dvs info om t.ex. humidity) under en flik som man skulle behöva klicka på i mobilen. Istället är den synlig direkt. Vår första tanke var att få förstasidan så "clean" som möjligt, men vi bestämde att det är viktigare att infon är lätt att se och att ju mindre man behöver klicka desto bättre.
 
+Vi har också skrotat idén om att resultatet av en sökning på search-sidan ska se ut som förstasidan. Istället stannar man kvar på samma sida för att kunna fortsätta söka på andra städer om man vill.
+
 ### Mobil
 <img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/mobil-home.jpeg" width="200">
 <img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/mobil-dark.jpeg" width="200">
