@@ -63,4 +63,6 @@ Det här var förslagen till loggor under mockup-fasen:
 <img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/logo2.png" width="100">
 <img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/logo3.png" width="100">
 
+Under arbetet med webbsidan designade vi sedan om dark mode-loggan så här: 
 
+<img src="https://github.com/signelindstrom/vsc-mp1-grupp3/blob/main/images/darklogo.png" width="100">
