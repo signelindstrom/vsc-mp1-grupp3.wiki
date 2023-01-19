@@ -17,3 +17,6 @@
 **--bgColorHeadFootDarkMode: hsl(217, 33%, 8%);**
 
 **--bgColorSideNavDarkMode: hsl(217, 33%, 8%, 0.8);**
+
+# Display
+Vi har endast använt flex på de containers som har innehåll i sig.
