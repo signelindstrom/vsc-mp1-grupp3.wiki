@@ -41,7 +41,9 @@ Vi har valt blå bakgrundsfärg till vår sida (light mode) eftersom vi vill att
 
 Textfärgen är en mycket mycket mörkt blå färg som nästan går mot svart. Då blir det läsligt mot den ljusa bakgrunden samtidigt som vi undviker alltför mycket kontrast som kan uppstå om man använder helt svart eller vitt. 
 
-Vi har tänkt på ett liknande sätt i vår dark mode-design, men vice versa. Fokus har varit på att det ska vara snällt för ögonen samtidigt som det är tydligt och vi behåller läsbarheten. Vi har inte utökat färgpaletten med t.ex. starkare accentfärger eftersom bilderna på vädret ibland är färgglada (t.ex. solen). Det ger tillräckligt mycket liv och kontrast på sidan. Istället varieras färgerna genom att bli ljusare/mörkare på de fält utgör samlat innehåll, för att gruppera infon på sidan. 
+Vi har tänkt på ett liknande sätt i vår dark mode-design, men vice versa. Fokus har varit på att det ska vara snällt för ögonen samtidigt som det är tydligt och vi behåller läsbarheten. Bakgrundsfärgen är mörkt blå, som en natthimmel för att knyta an till temat (väder) och anspela på natthimlen. 
+
+Vi har inte utökat färgpaletten mer än så med t.ex. starkare accentfärger, eftersom bilderna på vädret ibland är färgglada (t.ex. solen). Det ger tillräckligt mycket liv och kontrast på sidan. Istället varieras färgerna genom att bli ljusare/mörkare på de fält utgör samlat innehåll, för att gruppera infon på sidan. 
 
 
 
