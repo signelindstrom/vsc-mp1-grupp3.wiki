@@ -29,3 +29,19 @@ En funktion som tar emot en UTC-kod och omvandlar den till timmar och minuter i 
 console loggar följande meddelande: "Geolocation is not supported by this browser".
 
 ## Search
+Search.js används endast på search.html- filen. I search.js finns en eventListener som lyssnar efter ett klick på search-knappen. När användaren klickar på knappen hämtas informationen om den staden användaren sökt på.
+
+### getCity
+Tar emot en parameter med användarens sökning, hämtar staden som matchar sökningen och kallar sedan på **getCityData()**. 
+
+### getCityData
+Denna funktionen tar emot informationen från **getCity()** och tar fram coordinaterna för staden. sedan anropas funktionen **getWeather()**.
+
+### getWeather
+Denna funktionen tar emot latitude, longitude och cityData. Sedan hämtar den informationen om staden som skickats med och kallar på **weatherData()**.
+
+### weatherData
+Denna funktionen skapar html-kod och lägger till css-klassen .info-container. Därefter fylls html-koden med informationen om staden som skickats med som parameter. 
+
+### Övrigt
+Övrig kod är likadan som i script.js
