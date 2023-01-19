@@ -19,7 +19,8 @@
 
 # CSS-struktur
 **Style.css används på samtliga html-filer**
-##Display
+
+## Display
 Vi har endast använt flex istället för grid-layouts. Detta gör att sidan får ett bättre flow. 
 
 # Media queries
