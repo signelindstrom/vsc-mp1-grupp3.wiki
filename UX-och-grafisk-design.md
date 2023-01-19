@@ -34,12 +34,12 @@ Vi har också skrotat idén om att resultatet av en sökning på search-sidan sk
 
 ## Färgpalett 
 
-* **Light mode bakgrundsfärg: #d7f4f7**
-* **Light mode textfärg: #16191a**
-* **Dark mode bakgrundsfärg: #1b2535**
-* **Dark mode textfärg: #e5edf0**
-* **Ljusare bakgrund för text/info-rutorna: #eaf9fb**
-* **Dark mode bakgrund för text/info-rutorna: #0d121a**
+* **Light mode bakgrundsfärg: #d9f4f7 / hsl(186, 67%, 91%)**
+* **Light mode textfärg: ##151819 / hsl(195, 9%, 9%)**
+* **Dark mode bakgrundsfärg: #1b2636 / hsl(216, 33%, 16%)**
+* **Dark mode textfärg: #e5edf0 / hsl(196, 27%, 92%)**
+* **Ljusare bakgrund för text/info-rutorna: #eaf9fb / hsl(187, 68%, 95%)**
+* **Dark mode bakgrund för text/info-rutorna: #0e131b / hsl(217, 32%, 8%)**
 
 Vi har valt blå bakgrundsfärg till vår sida (light mode) eftersom vi vill att tankarna ska gå till en klar himmel. Samtidigt ville vi inte ha den för blå eller för saturerad, därför att vi ville ge ett lugnare intryck och inte göra vår sida alltför lik andra vädersidor. 
 
