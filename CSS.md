@@ -29,6 +29,7 @@ Hemsidan är designad och kodad efter mobile-first principen. Allt innehåll lä
 ## Breakpoints
 Vi har ett breakpoint på **@media screen and (min-width: 600px)** .
 Innehållet ändras och tar upp två kolumner.
+Vi har valt den här breakpointen därför att det är då navigationsmenyn till höger inte krockar med rubriken till vänster. 
 
 ## Dark-mode
 Vi har använt oss av **@media (prefers-color-scheme: dark)** för att känna av om användaren använder dark-mode på sitt operativsystem. Om användaren använder dark-mode så ändras alla variabler med färger anpassade till light-mode till färger anpassade till dark-mode. Dessa finns i grafisk design/UX-delen av wikin.
