@@ -27,7 +27,7 @@ Vi har endast använt flex istället för grid-layouts. Detta gör att sidan få
 Allt innehåll lägger sig i kolumner som defualt.
 
 ## Breakpoints
-Vi har ett breakpoint på min-width: 600px.
+Vi har ett breakpoint på @media screen and (min-width: 600px) .
 Innehållet ändras och tar upp två kolumner.
 
 ## Dark-mode
