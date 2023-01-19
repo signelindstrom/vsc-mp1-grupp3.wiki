@@ -13,4 +13,5 @@ I denna funktion fetch:ar vi på API:ets "Geocoder", och använder oss av "Rever
 Till sist så skickar vi long- och latitud koordinaterna till en funktion där vi får en kommande väderprognos. Där använder vi oss av "5 Day / 3 Hour Forecast" för att få temperatur och väder-ikon kl 12:00 kommande fyra dagar. Dessutom får vi ut 3-timmars spann för resten av dagens väder. För att allt det ska funka så hämtar vi dagens datum med hjälp av _"getDate"_, _"getMonth"_ och _"getFullYear"_ som hämtar den lokala datan. När vi då ska hämta våran 4-dagars prognos så går den igenom all information vi får och skippar datan där den hittar dagens datum. Därefter körs det igenom igen och letar denna gång upp all information som innehåller tiden 12:00:00. Alltså får vi ut väder kl 12:00 dom fyra kommande dagarna (samt temperatur och ikoner). 
 Sen vill vi få ut 3-timmars spannen för resten av dagen. Eftersom att API:et uppdateras med tiden så räcker det med att vi med hjälp av en for-loop får informationen från dom första fyra kommande 3-timmars spannen. Vi använder oss också av metoden _"split"_ för att kunna skriva ut bara den relevanta informationen.
 
+
 ## Search
