@@ -4,6 +4,7 @@ Innehållet i header och footer är likadant genom samtliga HTML-filer.
 
 Innehållet i main skiljer sig åt mellan sidorna/HTML-filerna.
 
+## Header
 Header består av:
 
 1 st rubrik 'h2' som också är en länk 'a' till startsidan index.html, denna är sidans logotyp, samt
