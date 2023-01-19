@@ -23,7 +23,7 @@
 Vi har endast använt flex istället för grid-layouts. Detta gör att sidan får ett bättre flow. 
 
 # Media queries
-**Hemsidan är designad och kodad efter mobile-first principen. Allt innehåll lägger sig i kolumner som defualt.**
+Hemsidan är designad och kodad efter mobile-first principen. Allt innehåll lägger sig i kolumner som defualt.
 
 ## Breakpoints
 Vi har ett breakpoint på **@media screen and (min-width: 600px)** .
