@@ -34,8 +34,8 @@ En ändring vi gjorde i stadiet mellan wireframes och mockups var att vi tog bor
 * **Light mode textfärg: #16191a**
 * **Dark mode bakgrundsfärg: #1b2535**
 * **Dark mode textfärg: #e5edf0**
-* **Ljusare bakgrund för text/info-rutorna: #ffffff med 50% opacity**
-* **Dark mode bakgrund för text/info-rutorna: #000000 med 50% opacity**
+* **Ljusare bakgrund för text/info-rutorna: #eaf9fb**
+* **Dark mode bakgrund för text/info-rutorna: #0d121a**
 
 Vi har valt blå bakgrundsfärg till vår sida (light mode) eftersom vi vill att tankarna ska gå till en klar himmel. Samtidigt ville vi inte ha den för blå eller för saturerad, därför att vi ville ge ett lugnare intryck och inte göra vår sida alltför lik andra vädersidor. 
 
