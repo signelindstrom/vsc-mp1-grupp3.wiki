@@ -1,5 +1,7 @@
 Samtliga HTML-filers body består i första led/förgreningspunkt av tre sibling elements: header, main, footer.
-Innehållet i header & footer är likadant genom samtliga HTML-filer.
+
+Innehållet i header och footer är likadant genom samtliga HTML-filer.
+
 Innehållet i main skiljer sig åt mellan sidorna/HTML-filerna.
 
 Header består av:
