@@ -2,8 +2,6 @@
 
 **--hoverGrey: hsl(230, 20%, 70%);**
 
-**--locationIcon: hsl(240, 87%, 65%);**
-
 **--bgColorLightMode: hsl(186, 67%, 91%);**
 
 **--txtColorLightMode: hsl(195, 8%, 9%);**
