@@ -33,5 +33,6 @@ Innehållet ändras och tar upp två kolumner.
 ## Dark-mode
 Vi har använt oss av **@media (prefers-color-scheme: dark)** för att känna av om användaren använder dark-mode på sitt operativsystem. Om användaren använder dark-mode så ändras alla variabler med färger anpassade till light-mode till färger anpassade till dark-mode.
 
+Vi har även en media query för att ändra färgerna för dark-mode på större skärmar **@media (prefers-color-scheme: dark) and (min-width: 600px)**.
 
 
