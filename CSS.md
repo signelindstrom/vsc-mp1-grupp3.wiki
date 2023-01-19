@@ -23,15 +23,14 @@
 Vi har endast använt flex istället för grid-layouts. Detta gör att sidan får ett bättre flow. 
 
 # Media queries
-**Hemsidan är designad och kodad efter mobile-first principen.**
-Allt innehåll lägger sig i kolumner som defualt.
+**Hemsidan är designad och kodad efter mobile-first principen. Allt innehåll lägger sig i kolumner som defualt.**
 
 ## Breakpoints
-Vi har ett breakpoint på @media screen and (min-width: 600px) .
+Vi har ett breakpoint på **@media screen and (min-width: 600px)** .
 Innehållet ändras och tar upp två kolumner.
 
 ## Dark-mode
-Vi har använt oss av @media (prefers-color-scheme: dark) för att känna av om användaren använder dark-mode på sitt operativsystem. Om användaren använder dark-mode så ändras alla variabler med färger anpassade till light-mode till färger anpassade till dark-mode.
+Vi har använt oss av **@media (prefers-color-scheme: dark)** för att känna av om användaren använder dark-mode på sitt operativsystem. Om användaren använder dark-mode så ändras alla variabler med färger anpassade till light-mode till färger anpassade till dark-mode.
 
 
 
