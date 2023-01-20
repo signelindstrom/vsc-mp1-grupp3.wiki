@@ -29,10 +29,13 @@ Main i HTML-filen “contact” består av:
 En “article” med två “section”. En “section” för en rubrik och text som informerar vad användaren kan kontakta oss om, och som även innehåller vårt formulär där användaren kan skicka in det de skriver i text-rutan, och en “section” för en bild på “oss”. Detta är uppdelat så för att texten och formuläret skall hamna tillsammans och bilden skall hamna bredvid i desktop. 
 
 Main i HTML-filen “search” består av:
+
 Två “article”. Den första består av en rubrik som beskriver vad användaren kan göra, “Search for a city to get the weather forecast” samt ett formulär för att utföra detta. I formuläret har vi gjort en “span” för att kunna hämta den data vi vill genom javascript-filen för “search”. Vår andra “article” på denna sida har inget innehåll i HTML-filen utan har en klass och ett id för att kunna hämta innehållet från API-et och visa det genom javascript. 
 
 
 
 ## Footer
 Footer består av:
+
+En paragraf med texten “© 2023 Weather Forecast AB” samt en “div” bestående av tre ikoner för tre olika sociala medier. Facebook, Instagram och Twitter. Varje ikon är en länk som tar användaren till respektive hemsida. 
 
