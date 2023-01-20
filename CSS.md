@@ -1,20 +1,36 @@
 # Färgvariabler
+
+### Allmänt
+
+_Hoverfärg (till navigationslänkar):_
 **--hoverGrey: hsl(230, 20%, 70%);**
 
+### Light mode
+
+_Bakgrundsfärg:_
 **--bgColorLightMode: hsl(186, 67%, 91%);**
 
+_Textfärg:_
 **--txtColorLightMode: hsl(195, 8%, 9%);**
 
-**--bgColorDarkMode: hsl(217, 33%, 16%);**
-
-**--txtColorDarkMode: hsl(196, 27%, 92%);**
-
+_Färg till header, footer och inforutor:_
 **--bgColorHeadFoot: hsl(187, 68%, 95%);**
 
+_Färg till sidonavigationen:_
 **--bgColorSideNav: hsl(0, 0%, 100%, 0.8);**
 
+### Dark mode
+
+_Bakgrundsfärg:_
+**--bgColorDarkMode: hsl(217, 33%, 16%);**
+
+_Textfärg:_
+**--txtColorDarkMode: hsl(196, 27%, 92%);**
+
+_Färg till header, footer och inforutor:_
 **--bgColorHeadFootDarkMode: hsl(217, 33%, 8%);**
 
+_Färg till sidonavigationen:_
 **--bgColorSideNavDarkMode: hsl(217, 33%, 8%, 0.8);**
 
 # CSS-struktur
